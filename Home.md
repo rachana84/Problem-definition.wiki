@@ -13,7 +13,7 @@ QUESTIONS| ANSWER| CATEGORY
 
 **OBSERVATIONS FROM SURVEY**
 OBSERVATION FROM SURVEY| REQUIREMENTS
--|-|-
+-|-
 1.Based on the weight of the machine and weight of the object can easily carry|The object weight should not exceed 50 gms
 2.Based on the cost of competing products in the market|cost of the gestured machine lie within the range of Rs.3500 to Rs.4000
 3.While lifting the machine it may loose few inner materials| Machine should not have sharp edges and should be non-corrosive
